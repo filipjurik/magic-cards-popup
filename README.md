@@ -11,6 +11,16 @@ A small companion integration for the **[Magic Cards](https://github.com/filipju
 
 The popup feature of the card itself works without this integration (opening from the card, from another card with `fire-dom-event`, or from JavaScript). You only need the integration for services and for the device list.
 
+## Screenshots
+
+The popup card in the editor, with its settings (content, size, position, animation, loading, backdrop and closing, look):
+
+![Popup card editor](docs/images/popup-editor.png)
+
+A popup opened on the dashboard (a Magic Cards design shown in the popup window):
+
+![A popup on the dashboard](docs/images/popup-result.png)
+
 ## How it works
 
 The services only fire events on the Home Assistant event bus (`magic_cards_popup_open`, `magic_cards_popup_close`). The Magic Cards frontend (`magic-cards-popup.js`, loaded together with `magic-cards.js`) listens for them in every open browser and shows or closes the popup there. Because of this a popup is shown in dashboards that are **currently open in a browser**.
