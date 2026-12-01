@@ -1,0 +1,101 @@
+open:
+  name: Open popup
+  description: Opens a Magic Cards popup in the connected dashboards. Any other popup option (card, dashboard, url, ...) can be added in YAML mode.
+  fields:
+    id:
+      name: Popup ID
+      description: ID of a custom:magic-cards-popup card. Leave empty when you pass card/dashboard/url directly.
+      example: kitchen
+      selector:
+        text:
+    users:
+      name: Users
+      description: Only open it for these HA users (names or IDs). Empty = everyone.
+      example: '["Jan"]'
+      selector:
+        object:
+    browser_id:
+      name: Browser ID
+      description: Only open it in this browser (see the editor / window.MagicCardsPopup.browserId).
+      example: kitchen-tablet
+      selector:
+        text:
+    title:
+      name: Title
+      selector:
+        text:
+    width:
+      name: Width
+      example: 500px
+      selector:
+        text:
+    height:
+      name: Height
+      example: 70vh
+      selector:
+        text:
+    position:
+      name: Position
+      selector:
+        select:
+          options:
+            - center
+            - top
+            - bottom
+            - left
+            - right
+            - top-left
+            - top-right
+            - bottom-left
+            - bottom-right
+    animation:
+      name: Animation
+      selector:
+        select:
+          options:
+            - none
+            - fade
+            - zoom
+            - slide
+            - slide-from-bottom
+            - slide-from-top
+            - slide-from-left
+            - slide-from-right
+            - flip-x
+            - flip-y
+            - rotate
+            - bounce
+            - blur
+    duration:
+      name: Duration (ms)
+      selector:
+        number:
+          min: 0
+          max: 5000
+          step: 50
+          mode: box
+    auto_close:
+      name: Auto close (s)
+      selector:
+        number:
+          min: 0
+          max: 3600
+          mode: box
+
+close:
+  name: Close popup
+  description: Closes the top popup (or all of them).
+  fields:
+    all:
+      name: Close all
+      default: false
+      selector:
+        boolean:
+    users:
+      name: Users
+      selector:
+        object:
+    browser_id:
+      name: Browser ID
+      selector:
+        text:

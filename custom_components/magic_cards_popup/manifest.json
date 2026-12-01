@@ -1,0 +1,12 @@
+{
+  "domain": "magic_cards_popup",
+  "name": "Magic Cards Popup",
+  "codeowners": ["@filipjurik"],
+  "dependencies": [],
+  "documentation": "https://github.com/filipjurik/magic-cards-popup",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/filipjurik/magic-cards-popup/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
