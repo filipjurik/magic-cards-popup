@@ -93,6 +93,12 @@ data:
 
 Every browser that loads the card registers itself (browser ID, a name, user agent, the last user and the last-seen time). The list is stored in Home Assistant storage (`magic_cards_popup.devices`) and is shown in the card editor, where an administrator can rename or remove devices. Nothing leaves your Home Assistant.
 
+## Support the project
+
+Magic Cards Popup is free and developed in my spare time. If it saves you time and you would like to support further development, you can buy me a coffee via [PayPal](https://paypal.me/filipjurik). Thank you!
+
+[![Support via PayPal](https://img.shields.io/badge/Support-PayPal-0070ba?logo=paypal&logoColor=white)](https://paypal.me/filipjurik)
+
 ## License
 
 [MIT](LICENSE)
